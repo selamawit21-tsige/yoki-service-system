@@ -1,0 +1,30 @@
+@import "tailwindcss";
+
+@theme {
+  /* This tells Tailwind to recognize these names in your code */
+  --color-hotel-gold: #D4AF37;
+  --color-hotel-onyx: #080808;
+  --color-hotel-cream: #F3E4E4;
+  
+  --font-serif: "Playfair Display", serif;
+}
+
+:root {
+  background-color: #080808;
+  color: #F3E4E4;
+}
+
+body {
+  margin: 0;
+  padding: 0;
+  -webkit-tap-highlight-color: transparent;
+}
+
+/* Hide scrollbar but keep scrolling functionality */
+.no-scrollbar::-webkit-scrollbar {
+  display: none;
+}
+.no-scrollbar {
+  -ms-overflow-style: none;
+  scrollbar-width: none;
+}
