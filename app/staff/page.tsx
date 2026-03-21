@@ -134,7 +134,7 @@ export default function StaffDashboard() {
 
 
             {req.status === 'pending' ? (
-              <button onClick={() => handleAccept(req.id)} className="px-8 py-4 rounded-4xl bg-white text-black font-black text-[8px] uppercase tracking-widest hover:bg-[#C5A059] transition-all">
+              <button onClick={() => handleAccept(req.id)} className="px-8 py-4 rounded-3xl bg-white text-black font-black text-[8px] uppercase tracking-widest hover:bg-[#C5A059] transition-all">
                 ACCEPT
               </button>
             ) : (

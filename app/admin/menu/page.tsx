@@ -121,11 +121,11 @@ export default function AdminMenuPage() {
               <option value="Main">Main</option>
               <option value="Drinks">Drinks</option>
               <option value="Dessert">Dessert</option>
-                  <option value="Main">traditional</option>
-              <option value="Drinks">burgers</option>
-              <option value="Dessert">pizza</option>
-              <option value="Drinks">hot drinks</option>
-              <option value="Dessert">smoothies</option>
+                  <option value="traditional">traditional</option>
+              <option value="burgers">burgers</option>
+              <option value="pizza">pizza</option>
+              <option value="hot drinks">hot drinks</option>
+              <option value="smoothies">smoothies</option>
             </select>
           </div>
         </div>
