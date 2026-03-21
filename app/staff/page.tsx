@@ -134,12 +134,12 @@ export default function StaffDashboard() {
 
 
             {req.status === 'pending' ? (
-              <button onClick={() => handleAccept(req.id)} className="px-8 py-4 rounded-2xl bg-white text-black font-black text-[10px] uppercase tracking-widest hover:bg-[#C5A059] transition-all">
+              <button onClick={() => handleAccept(req.id)} className="px-8 py-4 rounded-2xl bg-white text-black font-black text-[8px] uppercase tracking-widest hover:bg-[#C5A059] transition-all">
                 ACCEPT
               </button>
             ) : (
-              <button onClick={() => handleComplete(req.id)} className="px-6 py-4 rounded-2xl bg-green-600 text-white font-black text-[10px] uppercase tracking-widest flex items-center gap-2 hover:bg-green-500 transition-all">
-                <CheckCircle2 size={14} /> MARK AS DONE
+              <button onClick={() => handleComplete(req.id)} className="px-6 py-4 rounded-2xl bg-green-600 text-white font-black text-[8px] uppercase tracking-widest flex items-center gap-2 hover:bg-green-500 transition-all">
+                <CheckCircle2 size={14} />  DONE
               </button>
             )}
           </div>
